@@ -1,4 +1,5 @@
-# 欢迎来玩MC版的骗子酒馆！
+# 【骗子酒馆】数据包的维基——Liar's Bar for Kyou
+## 欢迎来玩MC版的骗子酒馆！
 通过安装这个数据包，你可以与小伙伴一起，在minecraft里玩最近非常火的steam游戏《骗子酒馆》，游戏规则和steam版一致，下面来讲解安装方法和游戏规则！
 ![15](https://github.com/user-attachments/assets/cadccf8a-44f8-4747-b005-ac00fa145fda)<br>
 
