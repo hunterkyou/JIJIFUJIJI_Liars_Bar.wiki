@@ -6,15 +6,18 @@
 ## 一、安装数据包和资源包<br>
 
 （1）首先要把数据包文件放到游戏存档目录下的datapacks文件夹里。<br>
-![1](https://github.com/user-attachments/assets/4da24cc0-0461-4676-a34f-e2231965f1a5)
+![1](https://github.com/user-attachments/assets/4da24cc0-0461-4676-a34f-e2231965f1a5)<br>
+
 （2）把资源包文件放到游戏目录下的resourcepacks文件夹里，并在游戏中选用。<br>
-![2](https://github.com/user-attachments/assets/b1a11f1a-8e41-4b16-96e1-bf2eb650a7d3)
-![3](https://github.com/user-attachments/assets/4b37b756-2dd7-45a8-912a-49bf8d697e70)
+![2](https://github.com/user-attachments/assets/b1a11f1a-8e41-4b16-96e1-bf2eb650a7d3)<br>
+![3](https://github.com/user-attachments/assets/4b37b756-2dd7-45a8-912a-49bf8d697e70)<br>
 
 ## 二、启用数据包<br>
 
 （1）运行命令 /datapack list <br>
 这将显示你可以使用的数据包，如果显示已启用了该数据包就不用下面的启用步骤了。<br>
+![4](https://github.com/user-attachments/assets/062fe388-be8f-4fce-acfc-5fb6ab8f517a)<br>
+
 （2）然后运行 /datapack enable "file/Liar's_Bar_for_Kyou_1.0.1_for_1.21.zip"<br>
 根据下载的版本也可能是/datapack enable "file/Liar's_Bar_for_Kyou_x.x.x_for_1.xx.zip"<br>
 （3）显示加载成功则成功加载了数据包。<br>
@@ -24,14 +27,23 @@
 这需要使用者有OP权限，目前可支持设置五个桌子同时游戏。<br>
 （1）运行命令 /function liar_bar:0_op<br>
 这将显示配置菜单，你可以按“T”键进入聊天框，在聊天框~~~~中设置每桌游戏的坐标、桌子、开关命令方块。<br>
+![5](https://github.com/user-attachments/assets/d39d875e-a64d-4eb4-accd-c5d82b5705fe)<br>
+
 （2）点击第一桌的【设置坐标】，输入你想创建桌子的中心点坐标<br>
 例如：/data modify storage jijifujiji_liat_bar a_table_position set value {x:0,y:0,z:0}<br>
 这就在0 0 0点设置了桌子的位置。<br>
+![7](https://github.com/user-attachments/assets/0ca19a9c-c439-4a38-a68d-277eb4895f53)<br>
+
 （3）点击第一桌的【生成结构】，将会在前面设置的坐标生成一套简易的桌椅。<br>
+![6](https://github.com/user-attachments/assets/efb6bbee-28ee-4939-8290-aa668f892930)<br>
 桌椅可以根据自己的需求修改样式。<br>
+![8](https://github.com/user-attachments/assets/ec57985f-1d8e-4f79-af50-d6ac70e58a7a)<br>
+
 （4）点击第一桌的【获取命令方块】，这样就获得用于启动游戏和结束游戏的命令方块。<br>
+![9](https://github.com/user-attachments/assets/6898897a-ecd7-4065-a9de-bb8929b3dbd3)<br>
 （5）在创造模式下，把命令方块放在桌子附近，并用红石信号激活，可以作为游戏的开关。<br>
 当然你也可以做一些装饰，让命令方块隐藏起来。<br>
+![10](https://github.com/user-attachments/assets/706b40d7-235b-42f8-9c33-4a2f805a709b)<br>
 
 其他的4桌也是同样的设置。如果你想在游戏时下注一些筹码，可以点击【开启赌博模式】按钮，这会让游戏变得更加有趣。<br>
 
