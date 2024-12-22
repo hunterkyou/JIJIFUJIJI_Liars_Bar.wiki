@@ -6,7 +6,10 @@
 ## 一、安装数据包和资源包<br>
 
 （1）首先要把数据包文件放到游戏存档目录下的datapacks文件夹里。<br>
+![1](https://github.com/user-attachments/assets/4da24cc0-0461-4676-a34f-e2231965f1a5)
 （2）把资源包文件放到游戏目录下的resourcepacks文件夹里，并在游戏中选用。<br>
+![2](https://github.com/user-attachments/assets/b1a11f1a-8e41-4b16-96e1-bf2eb650a7d3)
+![3](https://github.com/user-attachments/assets/4b37b756-2dd7-45a8-912a-49bf8d697e70)
 
 ## 二、启用数据包<br>
 
