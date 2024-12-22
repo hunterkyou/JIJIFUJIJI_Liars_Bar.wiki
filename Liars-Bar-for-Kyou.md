@@ -17,23 +17,23 @@
 
 ## 二、启用数据包<br>
 
-（1）运行命令 /datapack list <br>
+（1）运行命令 `/datapack list` <br>
 这将显示你可以使用的数据包，如果显示已启用了该数据包就不用下面的启用步骤了。<br>
 ![4](https://github.com/user-attachments/assets/062fe388-be8f-4fce-acfc-5fb6ab8f517a)<br>
 
-（2）然后运行 /datapack enable "file/Liar's_Bar_for_Kyou_1.0.1_for_1.21.zip"<br>
-根据下载的版本也可能是/datapack enable "file/Liar's_Bar_for_Kyou_x.x.x_for_1.xx.zip"<br>
+（2）然后运行 `/datapack enable "file/Liar's_Bar_for_Kyou_1.0.1_for_1.21.zip"`<br>
+根据下载的版本也可能是`/datapack enable "file/Liar's_Bar_for_Kyou_x.x.x_for_1.xx.zip"`<br>
 （3）显示加载成功则成功加载了数据包。<br>
 
 ## 三、游戏配置<br>
 
 这需要使用者有OP权限，目前可支持设置五个桌子同时游戏。<br>
-（1）运行命令 /function liar_bar:0_op<br>
+（1）运行命令 `/function liar_bar:0_op`<br>
 这将显示配置菜单，你可以按“T”键进入聊天框，在聊天框~~~~中设置每桌游戏的坐标、桌子、开关命令方块。<br>
 ![5](https://github.com/user-attachments/assets/d39d875e-a64d-4eb4-accd-c5d82b5705fe)<br>
 
 （2）点击第一桌的【设置坐标】，输入你想创建桌子的中心点坐标<br>
-例如：/data modify storage jijifujiji_liat_bar a_table_position set value {x:0,y:0,z:0}<br>
+例如：`/data modify storage jijifujiji_liat_bar a_table_position set value {x:0,y:0,z:0}`<br>
 这就在0 0 0点设置了桌子的位置。<br>
 ![7](https://github.com/user-attachments/assets/0ca19a9c-c439-4a38-a68d-277eb4895f53)<br>
 
