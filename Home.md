@@ -1,14 +1,6 @@
-This is a Liar's Bar for Minecraft, which players can install on servers or in other multiplayer games.
-The game version only supports 1.21+
-
 # 欢迎来玩MC版的骗子酒馆！
 通过安装这个数据包，你可以与小伙伴一起，在minecraft里玩最近非常火的steam游戏《骗子酒馆》，游戏规则和steam版一致，下面来讲解安装方法和游戏规则！
-# installation（安装和规则）
-
-
-<details>
-
-<summary>中文攻略（安装、配置、规则）</summary>
+# 安装、配置、规则
 这是一个数据包，需要安装在服务端，客户端需要安装对应的资源包。<br>
 
 ## 一、安装数据包和资源包<br>
@@ -65,15 +57,3 @@ The game version only supports 1.21+
 ### （4）【恶魔牌】：<br>
 恶魔牌是一张主牌，恶魔牌只可以单出。<br>
 如果被质疑的出牌是恶魔牌，则出牌人之外的其他玩家都要向自己开一枪。<br>
-
-
-</details>
-
-
-
-
-Firstly, this is a data package that can be installed and used in multiplayer games or servers. If you want to install this data package, make sure you can enter the game save directory and have op permission in the game.
-  
-
-
-
