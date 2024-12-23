@@ -73,6 +73,8 @@
 ### （2）出牌环节：<br>
 在出牌环节，被轮到的玩家可以选择出1至3张牌，或者质疑上家的出牌。<br>
 ![14](https://github.com/user-attachments/assets/e2e6bac6-ff49-4ef0-8941-1fa577db17ce)<br>
+![16](https://github.com/user-attachments/assets/960e6a86-05a9-4d63-8c02-460b7d62591c)
+![17](https://github.com/user-attachments/assets/d1e1d640-8b85-4b61-a09f-e60dabd14b83)
 
 ### （3）质疑玩家：<br>
 如果被质疑玩家出牌皆为主牌，则质疑玩家需要向自己开一枪，<br>
